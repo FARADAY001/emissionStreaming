@@ -9,37 +9,37 @@ class EmissionController {
     const Emission(
       id: 'doc',
       nom: 'Documentaires',
-      chaineRadio: 'Radio 4',
+      chaineRadio: 'Radio 1',
       cheminImage: 'assets/images/doc.jpg',
     ),
     const Emission(
       id: 'mode',
       nom: 'Tendances Mode',
-      chaineRadio: 'Radio 3',
+      chaineRadio: 'Radio 2',
       cheminImage: 'assets/images/mode.jpg',
     ),
     const Emission(
       id: 'crime',
       nom: 'Enquêtes Criminelles',
-      chaineRadio: 'Radio 2',
+      chaineRadio: 'Radio 3',
       cheminImage: 'assets/images/crime.jpg',
     ),
     const Emission(
       id: 'foot',
       nom: 'Match de Foot',
-      chaineRadio: 'Radio 5',
+      chaineRadio: 'Radio 4',
       cheminImage: 'assets/images/foot.jpg',
     ),
     const Emission(
       id: 'meteo',
       nom: 'Streaming Météo',
-      chaineRadio: 'Radio 1',
+      chaineRadio: 'Radio 5',
       cheminImage: 'assets/images/meteo.jpg',
     ),
     const Emission(
       id: 'news',
       nom: 'Que des news',
-      chaineRadio: 'Radio 4',
+      chaineRadio: 'Radio 6',
       cheminImage: 'assets/images/news.jpg',
     ),
   ];
